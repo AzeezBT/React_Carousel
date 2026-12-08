@@ -1,6 +1,6 @@
 ### Ex05 Image Carousel
 
-### Date:06-12-2026
+### Date:31-08-2026
 
 ### AIM
 
@@ -187,3 +187,13 @@ button:hover {
 
 p {
   font-size: 18px;
+}
+```
+### OUTPUT 
+<img width="1917" height="1085" alt="image" src="https://github.com/user-attachments/assets/dfb83359-5c0b-4dd9-8f30-2eb89086803d" />
+
+<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/ac594fdb-1757-4f0e-b9eb-c1ac4001e92d" />
+
+### RESULT
+
+The program for creating Image Carousel using React is executed successfully.
